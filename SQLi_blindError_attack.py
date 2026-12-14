@@ -19,8 +19,8 @@ def def_handler(sig, frame):
 signal.signal(signal.SIGINT, def_handler)
 
 # Variables globales
-url = 'https://0af8009c037231b3817b6b5e008a007b.web-security-academy.net/'
-tracking_id = 'r8CCBpxXJBtRguQe'
+url = 'URL'
+tracking_id = 'TRACKING_ID_ACA'
 characters = string.ascii_lowercase + string.digits
 
 def makeSQLi():
