@@ -16,7 +16,7 @@ def def_handler(sig, frame):
 
 signal.signal(signal.SIGINT, def_handler)
 
-# Variables globales (actualiza la URL y la cookie TrackingId de tu laboratorio)
+# Variables globales (actualiza la URL y la cookie )
 url = 'URL'
 tracking_id = 'TRAKING_ID'
 characters = string.ascii_lowercase + string.digits
